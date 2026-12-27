@@ -2,7 +2,9 @@
 
 <img src="GraphQL-Introspection/images/wsi-logo.jpg" width="150" alt="Web Security Insights logo">
 
-**Maloy Roy Orko | Web Security Insights**
+## Maloy Roy Orko
+
+**Credit to: Maloy Roy Orko | [Web Security Insights](https://www.websecurityinsights.my.id/)**
 
 | Challenge information | Details |
 | --- | --- |
@@ -107,4 +109,4 @@ The biggest takeaway from this challenge is that a web application's visible fea
 
 Thanks to Root-Me and the challenge creator for maintaining this educational environment.
 
-**Credit:** Maloy Roy Orko | [Web Security Insights](https://www.websecurityinsights.my.id/)
+**Credit to: Maloy Roy Orko | [Web Security Insights](https://www.websecurityinsights.my.id/)**
