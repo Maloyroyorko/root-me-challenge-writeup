@@ -44,7 +44,7 @@ In this exercise, reviewing the schema in InQL revealed an additional operation 
 
 ![GraphQL schema review](GraphQL-Introspection/images/03-schema-review.png)
 
-*Figure 3 — InQL displaying schema information. Challenge-specific solution details have been masked.*
+*Figure 3 — InQL displaying the schema information captured during the lab.*
 
 The important observation was the difference between what the interface offered and what the server actually exposed. Hiding a feature in the frontend does not enforce access control on its underlying resolver.
 
@@ -54,7 +54,7 @@ The recorded API response confirmed that the additional operation returned the c
 
 ![Successful lab response](GraphQL-Introspection/images/04-result.png)
 
-*Figure 4 — Successful response in Repeater. The exact solution input and flag are intentionally omitted.*
+*Figure 4 — Successful response in Repeater, with the flag redacted.*
 
 The HTTP status was 200 OK, but the meaningful evidence was in the response body. GraphQL can return application-level errors with HTTP 200; status codes alone are therefore insufficient to determine whether a query succeeded.
 
