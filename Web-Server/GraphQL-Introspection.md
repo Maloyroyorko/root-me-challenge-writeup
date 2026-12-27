@@ -1,6 +1,6 @@
 # GraphQL Introspection — Root-Me
 
-<img src="GraphQL-Introspection/images/wsi-logo.jpg" width="150" alt="Web Security Insights logo">
+<img src="images/wsi-logo.jpg" width="150" alt="Web Security Insights logo">
 
 ## Maloy Roy Orko
 
@@ -20,7 +20,7 @@
 
 The exercise starts with a simple web application that displays rocket information according to a selected country. At first glance, there is not much to investigate on the page itself. The interesting part of the challenge is the API behind it: the interface presents a small subset of the data that the server can actually return.
 
-![RocketsLand application](GraphQL-Introspection/images/rocketsland-full.png)
+![RocketsLand application](images/graphql-rocketsland-full.png)
 
 *Figure 1 — The application and its country-selection interface.*
 
@@ -30,7 +30,7 @@ I examined the application's request and response in Burp Suite. The request use
 
 The ordinary query selected the rocket's name, country, active status and identifier. For France, the recorded response contained one result: Diamant, with active status represented as the integer zero and an identifier of one.
 
-![Baseline API request and response](GraphQL-Introspection/images/normal-request-full.png)
+![Baseline API request and response](images/graphql-normal-request-full.png)
 
 *Figure 2 — A normal GraphQL transaction captured in Repeater.*
 
@@ -44,7 +44,7 @@ GraphQL introspection allows clients and developer tools to inspect the structur
 
 In this exercise, reviewing the schema in InQL revealed an additional operation that was not represented in the site's visible interface. Its argument was a non-null integer, meaning a valid integer value was required. The operation returned a structured record, including a value outside the ordinary rocket listing.
 
-![GraphQL schema review](GraphQL-Introspection/images/inql-schema-full.png)
+![GraphQL schema review](images/graphql-inql-schema-full.png)
 
 *Figure 3 — InQL displaying the schema information captured during the lab.*
 
@@ -54,7 +54,7 @@ The important observation was the difference between what the interface offered 
 
 The recorded API response confirmed that the additional operation returned the challenge's success message and flag. The result was not simply a schema description: it contained an actual data value returned by the server.
 
-![Successful lab response](GraphQL-Introspection/images/success-flag-hidden.png)
+![Successful lab response](images/graphql-success-flag-hidden.png)
 
 *Figure 4 — Successful response in Repeater, with the flag redacted.*
 
