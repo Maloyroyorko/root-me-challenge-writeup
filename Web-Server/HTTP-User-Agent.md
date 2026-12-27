@@ -7,6 +7,8 @@
 **Solved by: Maloy Roy Orko**  
 **Credit to: Maloy Roy Orko | [Web Security Insights](https://www.websecurityinsights.my.id/)**
 
+**Challenge solved and evidence collected by Maloy Roy Orko. Write-up prepared with AI assistance.**
+
 | Challenge information | Details |
 | --- | --- |
 | Platform | Root-Me |
